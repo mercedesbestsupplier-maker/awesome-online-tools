@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "CoverCalc Pro",
+    "url": "https://covercalcpro.com/",
+    "description": "Free landscape material calculators for mulch, soil, gravel, pine straw and sod, estimating bags, cubic yards, coverage and material costs.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
